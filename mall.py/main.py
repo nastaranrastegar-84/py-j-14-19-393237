@@ -16,15 +16,9 @@ sabad_tedad = []
 pool = 500000
 
 while True:
-    print("1. Show kala")
-    print("2. Kharid")
-    print("3. Sabad")
-    print("4. Pool")
-    print("5. Exit")
+    menu=("1.show kala 2.kharid 3.sabad 4.pool 5.exit:")
 
-    gozine = input("Gozine: ")
-
-    match gozine:
+    match menu:
         case "1":
             show_kala(kala, gheymat, mojodi)
         case "2":
